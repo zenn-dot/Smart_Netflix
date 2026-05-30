@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Swapped",
+    "image": "1.jpg",
+    "year": 2024,
+    "age": "13+",
+    "type": "Movie",
+    "genre": ["Comedy", "Fantasy", "Romance"],
+    "description": "Two very different women wake up to find they've switched lives overnight — and must navigate each other's worlds before time runs out. A heartfelt and hilarious journey about identity, ambition, and what truly matters."
+  },
+  {
+    "title": "Stranger Things",
+    "image": "2.jpg",
+    "year": 2016,
+    "age": "16+",
+    "type": "Series",
+    "genre": ["Horror", "Sci-Fi", "Drama", "Thriller"],
+    "description": "When a boy vanishes into thin air, a small town is plunged into a terrifying mystery involving secret government experiments and a strange girl with supernatural powers. The Upside Down is closer than you think."
+  },
+  {
+    "title": "Money Heist",
+    "image": "3.jpg",
+    "year": 2017,
+    "age": "18+",
+    "type": "Series",
+    "genre": ["Crime", "Thriller", "Drama", "Action"],
+    "description": "A criminal mastermind known only as The Professor recruits eight thieves to pull off the most audacious heist in history — taking over the Royal Mint of Spain. Every second counts, and every move is part of the plan."
+  },
+  {
+    "title": "Bridgerton",
+    "image": "4.jpg",
+    "year": 2020,
+    "age": "16+",
+    "type": "Series",
+    "genre": ["Romance", "Drama", "Historical"],
+    "description": "In the glittering ballrooms of Regency-era London, the Bridgerton family navigates love, scandal, and society's impossible expectations. Passion burns beneath every perfectly pressed glove."
+  },
+  {
+    "title": "Rousey vs Carano",
+    "image": "5.jpg",
+    "year": 2023,
+    "age": "16+",
+    "type": "Movie",
+    "genre": ["Documentary", "Sport", "Drama"],
+    "description": "The untold story behind two of MMA's fiercest pioneers — their rivalry, their rise, and the sacrifices that defined a generation of women in combat sports. Raw, unfiltered, and unforgettable."
+  },
+  {
+    "title": "Emily in Paris",
+    "image": "6.jpg",
+    "year": 2020,
+    "age": "13+",
+    "type": "Series",
+    "genre": ["Romance", "Comedy", "Drama"],
+    "description": "An ambitious American marketing executive lands her dream job in Paris — only to find that charming the city of love is far more complicated than any campaign. Style, culture clash, and unexpected romance collide."
+  },
+  {
+    "title": "Bloodhounds",
+    "image": "7.jpg",
+    "year": 2023,
+    "age": "18+",
+    "type": "Series",
+    "genre": ["Action", "Crime", "Thriller"],
+    "description": "Two young boxers with nothing to lose are pulled into the ruthless underground world of illegal loan sharks — and must fight their way out. A high-octane Korean thriller where every punch carries a price."
+  },
+  {
+    "title": "War Machine",
+    "image": "8.jpg",
+    "year": 2017,
+    "age": "16+",
+    "type": "Movie",
+    "genre": ["War", "Satire", "Drama", "Action"],
+    "description": "A celebrated four-star general arrives in Afghanistan with boundless ambition and an unshakeable belief that he can win an unwinnable war. A sharp, darkly comic portrait of power, ego, and institutional absurdity."
+  },
+  {
+    "title": "Squid Game",
+    "image": "9.jpg",
+    "year": 2021,
+    "age": "18+",
+    "type": "Series",
+    "genre": ["Thriller", "Drama", "Action", "Horror"],
+    "description": "Hundreds of desperate people accept a mysterious invitation to compete in children's games — with deadly consequences for every loser. Behind the colorful façade lies a brutal indictment of greed and inequality."
+  },
+  {
+    "title": "Money Heist: Berlin and The Lady with an Ermine",
+    "image": "10.jpg",
+    "year": 2023,
+    "age": "18+",
+    "type": "Movie",
+    "genre": ["Crime", "Thriller", "Drama"],
+    "description": "Before the Royal Mint, Berlin masterminded an impossible heist in Paris — stealing a priceless da Vinci masterpiece while falling dangerously in love. Elegance, obsession, and betrayal at the highest level."
+  }
+]
